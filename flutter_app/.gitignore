@@ -1,0 +1,110 @@
+# =====================================================================================
+# FLUTTER PROJECT CLEAN GITIGNORE
+# =====================================================================================
+
+# ---------------------------
+# Flutter & Dart build cache
+# ---------------------------
+.dart_tool/
+.buildlog/
+.packages
+.pub/
+build/
+coverage/
+.melos_tool/
+
+# Generated files
+flutter_*.png
+lib/generated_plugin_registrant.dart
+**/GeneratedPluginRegistrant.*
+**/ephemeral/
+**/.dart_tool/
+**/gen/
+**/.generated/
+
+# ---------------------------
+# Android
+# ---------------------------
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties
+**/android/app/release/
+**/android/app/debug/
+**/android/app/profile/
+**/android/.idea/
+**/android/gradlew*
+**/android/gradle-wrapper.jar
+**/android/captures/
+**/android/build/
+
+# ---------------------------
+# iOS
+# ---------------------------
+**/ios/Flutter/ephemeral/
+**/ios/.symlinks/
+**/ios/Pods/
+**/ios/build/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/GeneratedPluginRegistrant.swift
+**/ios/.idea/
+**/ios/.last_build_id
+**/ios/.generated/
+**/ios/DerivedData/
+
+# ---------------------------
+# macOS
+# ---------------------------
+**/macos/Flutter/ephemeral/
+**/macos/Pods/
+**/macos/build/
+**/macos/.idea/
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# ---------------------------
+# Windows
+# ---------------------------
+**/windows/flutter/ephemeral/
+**/windows/build/
+**/windows/GeneratedPluginRegistrant.*
+
+# ---------------------------
+# Web
+# ---------------------------
+**/web/.dart_tool/
+**/web/build/
+**/web/generated_plugin_registrant.dart
+
+# ---------------------------
+# IDE & Editor
+# ---------------------------
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+xcuserdata/
+DerivedData/
+*.xcuserstate
+*.xcworkspace
+
+# ---------------------------
+# System / OS junk
+# ---------------------------
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.lock
+*.swp
+*.orig
+*.bak
+
+# ---------------------------
+# Optional: Secrets / Local Config
+# ---------------------------
+.env
+*.env.*
+secrets/
+keys/
+private/
+config/local/
